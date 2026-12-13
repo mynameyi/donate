@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f8fc">
+  <meta name="description" content="如果我的开源项目对你有帮助，欢迎通过微信或支付宝支持我。">
+  <title>支持开源 · 微信 / 支付宝</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: Inter, "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+      color: #202635;
+      background: #f6f8fc;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      min-width: 320px;
+      min-height: 100vh;
+      margin: 0;
+      background:
+        radial-gradient(ellipse at 12% 0%, rgba(66, 153, 130, .11), transparent 34rem),
+        radial-gradient(ellipse at 92% 8%, rgba(71, 112, 220, .10), transparent 32rem),
+        #f6f8fc;
+    }
+
+    main {
+      width: min(100% - 36px, 960px);
+      margin: 0 auto;
+      padding: 72px 0 36px;
+    }
+
+    header { margin: 0 auto 34px; text-align: center; }
+
+    .eyebrow {
+      margin: 0 0 14px;
+      color: #667085;
+      font-size: 12px;
+      font-weight: 750;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(30px, 5vw, 46px);
+      line-height: 1.18;
+      letter-spacing: -.04em;
+    }
+
+    .intro {
+      max-width: 590px;
+      margin: 16px auto 0;
+      color: #667085;
+      font-size: 16px;
+      line-height: 1.8;
+    }
+
+    .payments {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+      margin: 0 auto;
+    }
+
+    .card {
+      overflow: hidden;
+      padding: 24px;
+      border: 1px solid rgba(26, 38, 62, .08);
+      border-radius: 22px;
+      background: rgba(255, 255, 255, .92);
+      box-shadow: 0 18px 50px rgba(36, 51, 83, .08);
+      text-align: center;
+    }
+
+    .method {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin: 0 0 17px;
+      font-size: 20px;
+      font-weight: 750;
+    }
+
+    .dot { width: 10px; height: 10px; border-radius: 50%; }
+    .wechat .dot { background: #19b56a; }
+    .alipay .dot { background: #1677ff; }
+
+    .qr-link {
+      display: block;
+      overflow: hidden;
+      width: min(100%, 360px);
+      aspect-ratio: 1;
+      margin: 0 auto;
+      border: 1px solid #edf0f4;
+      border-radius: 15px;
+      background: #fff;
+    }
+
+    .qr-link img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .hint {
+      margin: 16px 0 0;
+      color: #667085;
+      font-size: 14px;
+    }
+
+    footer {
+      margin-top: 28px;
+      color: #8a93a4;
+      font-size: 13px;
+      line-height: 1.7;
+      text-align: center;
+    }
+
+    @media (max-width: 650px) {
+      main { width: min(100% - 28px, 440px); padding-top: 44px; }
+      header { margin-bottom: 25px; }
+      .intro { font-size: 15px; }
+      .payments { grid-template-columns: 1fr; gap: 16px; }
+      .card { padding: 20px; }
+      .qr-link { width: min(100%, 340px); }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">OPEN SOURCE · THANK YOU</p>
+      <h1>感谢你支持开源</h1>
+      <p class="intro">如果我的项目对你有帮助，欢迎扫码支持。每一份心意，都会帮助我持续维护和改进项目。</p>
+    </header>
+
+    <section class="payments" aria-label="捐赠方式">
+      <article class="card wechat">
+        <h2 class="method"><span class="dot" aria-hidden="true"></span>微信支付</h2>
+        <a class="qr-link" href="assets/wechat-pay.jpg" target="_blank" rel="noreferrer" aria-label="打开微信收款码原图">
+          <img src="assets/wechat-pay.jpg" alt="微信收款二维码">
+        </a>
+        <p class="hint">打开微信，扫一扫</p>
+      </article>
+
+      <article class="card alipay">
+        <h2 class="method"><span class="dot" aria-hidden="true"></span>支付宝</h2>
+        <a class="qr-link" href="assets/alipay.jpg" target="_blank" rel="noreferrer" aria-label="打开支付宝收款码原图">
+          <img src="assets/alipay.jpg" alt="支付宝收款二维码">
+        </a>
+        <p class="hint">打开支付宝，扫一扫</p>
+      </article>
+    </section>
+
+    <footer>感谢你的支持，也欢迎通过 Issue 或 Pull Request 参与项目。</footer>
+  </main>
+</body>
+</html>
+
